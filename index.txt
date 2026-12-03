@@ -1,0 +1,9 @@
+1e.c: Process creation with fork and exec
+2e.c: Basic file operations using system calls
+3e.sh: Shell scripting exercises and utilities
+4e.c: First Come First Served scheduling
+4eii.c: Non-preemptive Shortest Job First scheduling
+5e.c: Round Robin CPU scheduling
+5eii.c: Priority based CPU scheduling
+6e.c: Producer Consumer synchronization using semaphores
+7e.c: First Best Worst Fit allocation
